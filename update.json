@@ -1,11 +1,11 @@
 {
-  "versionCode": 240,
-  "versionName": "0.2.40",
-  "build": "40",
-  "size": 2275204,
-  "sha256": "29986726f098b65c769289f2a3a65ac53108b5d9ce5f44908508647bb01620a2",
-  "builtAt": "2026-12-30T21:15:33Z",
-  "notes": "## 星语酒馆 APK（构建 #40）\n\n- versionCode: 240\n- versionName: 0.2.40\n- sha256: 29986726f098b65c769289f2a3a65ac53108b5d9ce5f44908508647bb01620a2\n- 提交：`cc21663f`\n- 标签说明：android\n\n### 更新内容\n- 应用内检查与下载更新、更新提示角标\n- 全新看板娘「星奈」立绘与 APP 图标；首页看板娘与三模式 AI 对话式快速捏设定\n- 会话详情分块设定（世界/角色/情景/文风/记忆，支持手改与 AI 修改）、筛选与批量删除（同步清理本地文件）\n- 按住说话（云端语音识别 API，不依赖手机系统识别服务）、主题切换、AI 生图与视频接口\n",
+  "versionCode": 241,
+  "versionName": "0.2.41",
+  "build": "41",
+  "size": 2275448,
+  "sha256": "608a03baa69e82e6e260873c6decb962974bef74c8bf692fc68c59e4f0d0d938",
+  "builtAt": "2026-12-30T22:23:40Z",
+  "notes": "## 星语酒馆 APK（构建 #41）\n\n- versionCode: 241\n- versionName: 0.2.41\n- sha256: 608a03baa69e82e6e260873c6decb962974bef74c8bf692fc68c59e4f0d0d938\n- 提交：`bb537023`\n- 标签说明：android\n\n### 更新内容\n- 应用内检查与下载更新、更新提示角标\n- 全新看板娘「星奈」立绘与 APP 图标；首页看板娘与三模式 AI 对话式快速捏设定\n- 会话详情分块设定（世界/角色/情景/文风/记忆，支持手改与 AI 修改）、筛选与批量删除（同步清理本地文件）\n- 按住说话（云端语音识别 API，不依赖手机系统识别服务）、主题切换、AI 生图与视频接口\n",
   "downloadUrls": [
     "https://ghproxy.net/https://github.com/JinTao26/tavern-mobile-updates/releases/download/standalone-latest/tavern-standalone.apk",
     "https://gh-proxy.com/https://github.com/JinTao26/tavern-mobile-updates/releases/download/standalone-latest/tavern-standalone.apk",
