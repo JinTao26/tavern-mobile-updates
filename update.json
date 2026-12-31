@@ -1,11 +1,11 @@
 {
-  "versionCode": 251,
-  "versionName": "0.2.51",
-  "build": "51",
-  "size": 2341586,
-  "sha256": "709cda6a8049715aad8aa138cc65eafaa27311f984360c085f06e7c081e49ae7",
-  "builtAt": "2026-12-31T06:39:48Z",
-  "notes": "## MIRA APK（构建 #51）\n\n- versionCode: 251\n- versionName: 0.2.51\n- sha256: 709cda6a8049715aad8aa138cc65eafaa27311f984360c085f06e7c081e49ae7\n- 提交：`a8c747af`\n- 标签说明：android\n\n### 更新内容\n- 应用内检查与下载更新、更新提示角标\n- 全新看板娘「星奈」立绘与 APP 图标；首页看板娘与三模式 AI 对话式快速捏设定\n- 会话详情分块设定（世界/角色/情景/文风/记忆，支持手改与 AI 修改）、筛选与批量删除（同步清理本地文件）\n- 按住说话（云端语音识别 API，不依赖手机系统识别服务）、主题切换、AI 生图与视频接口\n",
+  "versionCode": 252,
+  "versionName": "0.2.52",
+  "build": "52",
+  "size": 2339986,
+  "sha256": "52bcdc5813d3338f15150f87b976e948d96ff11eea6a0b3c66ba3b59a92541d9",
+  "builtAt": "2026-12-31T06:48:04Z",
+  "notes": "## MIRA APK（构建 #52）\n\n- versionCode: 252\n- versionName: 0.2.52\n- sha256: 52bcdc5813d3338f15150f87b976e948d96ff11eea6a0b3c66ba3b59a92541d9\n- 提交：`04e58fca`\n- 标签说明：android\n\n### 更新内容\n- 应用内检查与下载更新、更新提示角标\n- 全新看板娘「星奈」立绘与 APP 图标；首页看板娘与三模式 AI 对话式快速捏设定\n- 会话详情分块设定（世界/角色/情景/文风/记忆，支持手改与 AI 修改）、筛选与批量删除（同步清理本地文件）\n- 按住说话（云端语音识别 API，不依赖手机系统识别服务）、主题切换、AI 生图与视频接口\n",
   "downloadUrls": [
     "https://ghproxy.net/https://github.com/JinTao26/tavern-mobile-updates/releases/download/standalone-latest/tavern-standalone.apk",
     "https://gh-proxy.com/https://github.com/JinTao26/tavern-mobile-updates/releases/download/standalone-latest/tavern-standalone.apk",
